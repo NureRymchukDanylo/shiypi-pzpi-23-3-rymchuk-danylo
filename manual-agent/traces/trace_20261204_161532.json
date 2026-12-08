@@ -1,0 +1,29 @@
+{
+  "goal": "Опиши запах коду \"Long Method\".",
+  "stop_reason": "finish",
+  "steps": 2,
+  "llm_calls": 2,
+  "final_answer": "Запах коду \"Long Method\" виникає, коли метод, функція або процедура стають занадто великими. Для його усунення рекомендується використовувати рефакторинг: виділення методу (Extract Method), заміну тимчасової змінної запитом (Replace Temp with Query) або декомпозицію умовного оператора (Decompose Conditional).",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_code_smell",
+      "arguments": {
+        "name": "long-method"
+      },
+      "decision_summary": "Виконую пошук інформації про запах коду 'Long Method' для виконання запиту користувача.",
+      "observation": "long-method: Long Method: a method, function, or procedure that has grown too large. Refactoring: Extract Method, Replace Temp with Query, Decompose Conditional.",
+      "seconds": 4.77
+    },
+    {
+      "step": 2,
+      "action": "finish",
+      "arguments": {
+        "answer": "Запах коду \"Long Method\" виникає, коли метод, функція або процедура стають занадто великими. Для його усунення рекомендується використовувати рефакторинг: виділення методу (Extract Method), заміну тимчасової змінної запитом (Replace Temp with Query) або декомпозицію умовного оператора (Decompose Conditional)."
+      },
+      "decision_summary": "Інформація про запах коду отримана, тому надаю фінальну відповідь.",
+      "observation": null,
+      "seconds": 1.35
+    }
+  ]
+}
